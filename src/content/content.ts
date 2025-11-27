@@ -429,7 +429,7 @@ class Recorder {
         
         // Get AI-generated locator
         selector = await AILocatorService.generateLocator(context, this.apiKey, this.model);
-        confidence = 95; // AI-generated locators are high confidence
+        confidence = 0.95; // AI-generated locators are high confidence
         console.log('AI-generated locator:', selector);
       } catch (error) {
         // Check if context became invalid during async operation
